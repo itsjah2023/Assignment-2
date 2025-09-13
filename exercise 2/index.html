@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+        <meta charset="UTF-8">
+        <title> Background CSS Demo </title>
+        <link rel="stylesheet" href="styles.css">
+        <link rel="stylesheet" href="https://get.mavo.io/mavo.css"/>
+        <script src="https://get.mavo.io/mavo.js"></script>
+
+    
+</head>
+
+<body mv-app="DemoBackgroundTest">
+    
+    <header>
+        <h1>  Background  Interactive Testing app for CSS </h1>
+        <p> The  background  property in CSS allows user to make changes to the background in their webpage.(eg. color, image, repeat, position and size)
+            Test out how the background works by interating with the controls below.
+        </p>
+    </header>
+<main>
+    <section class="controls"> </section>
+    <h2> Controls for CSS Background </h2>
+
+<label>
+    Color Background:
+    <input type="color" property="BGcolor" value="#B0422C">
+</label>
+
+<label>
+    Image Background:
+    <input type="url" property="BGimage" placeholder="eg. https://unsplash.com/s/photos/html">
+</label>
+
+<label>
+    Repeat Background:
+    <select property="BGrepeat">
+        <option value="repeat"> repeat </option>
+        <option value="repeat-x"> repeat-x </option>
+        <option value="repeat-y"> repeat-y </option>
+        <option value="no-repeat"> no-repeat </option>
+        <option value="revert"> revert </option>
+        <option value="unset"> unset </option>
+    </select>
+    </label>
+
+<label>
+    Background Size:
+    <select property="BGsize">
+        <option value="auto"> auto </option>
+        <option value="cover"> cover </option>
+        <option value="contain"> contain </option>
+        <option value="revert"> revert </option>
+        <option value="unset"> unset </option>
+    </select>
+    </label>
+
+<section class="preview">
+        <h2> Preview </h2>
+        <div class="box"
+        style="background: [BGcolor] url('[BGimage]') [BGrepeat] center / [BGsize]">
+
+    </div>
+    </section>
+
+<section class="code">
+    <h2> CSS </h2>
+    <pre><code>
+.box {
+     background: [BGcolor] url('[BGimage]') [BGrepeat] / [BGsize];
+}
+
+
+    </code></pre>
+</section>
+
+</main>
+
+</body>
+
+
+
+
+</html>
